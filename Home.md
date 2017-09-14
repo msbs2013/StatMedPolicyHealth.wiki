@@ -7,7 +7,7 @@ Longitudinal Data Analysis topics such as survival Analysis, Kaplan-Meier method
 # General statistics and statistical modelling
 
 ## Books
-Following are some great books that focus on a more practical introduction to statistics and statistical modelling (e.g. using R as a compute environment). The order of books loosely reflects the increase in complexity of the material covered.
+Following are books that focus on a more practical introduction to statistics and statistical modelling (e.g. using R as a compute environment). The order of books loosely reflects the increase in complexity of the material covered.
 
 [<img src="deVeaux.jpg" alt="deVeaux" style="height: 200px;"/>](http://www.bookdepository.com/STATS-Richard-D-de-Veaux/9780134243900)
 [<img src="dalgaard.jpg" alt="Dalgaard" style="height: 200px;"/>](https://www.bookdepository.com/Introductory-Statistics-with-R/9780387790534)
